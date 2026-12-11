@@ -18,7 +18,7 @@ export default function App() {
 
       <section className="hero wrap">
         <div className="eyebrow"><span className="pulse"/> YOUR FIRST CLOUD DEPLOYMENT</div>
-        <h1>Build once.<br/><span>Deploy everywhere.</span></h1>
+        <h1>Build once.<br/><span>My First React Deployment!</span></h1>
         <p className="intro">A React application ready for GitHub and Azure Static Web Apps. Connect your repository and let the CI/CD pipeline handle future deployments.</p>
         <div className="actions">
           <a className="primary" href="https://learn.microsoft.com/azure/static-web-apps/" target="_blank" rel="noreferrer">Explore Azure Static Web Apps <ArrowUpRight size={17}/></a>
